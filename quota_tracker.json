@@ -2,12 +2,12 @@
     "monthly_limit_pu": 30000,
     "monthly_limit_requests": 30000,
     "current_month": "2026-12",
-    "processing_units_used": 1330,
-    "requests_used": 35,
-    "last_updated": "2026-12-05T17:33:08.453473",
+    "processing_units_used": 1520,
+    "requests_used": 40,
+    "last_updated": "2026-12-06T03:34:51.116957",
     "daily_budget_pu": 1000,
     "daily_budget_requests": 1000,
-    "collections_today": 10,
-    "last_collection_date": "2026-12-05",
+    "collections_today": 5,
+    "last_collection_date": "2026-12-06",
     "notes": "Quota resets on the 1st of each month"
 }

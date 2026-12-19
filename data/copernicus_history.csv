@@ -866,3 +866,4 @@ timestamp,polygon_id,ndvi_mean,ndwi_mean,ndsi_mean,ndsi_interp,map_rgb,map_ndvi,
 2026-12-17 15:27:39,los_valles_veraguas,0.7913398146629333,-0.6901500225067139,-0.2537747025489807,Vegetación cubriendo,data/maps/farm_rgb_20261217.png,data/maps/farm_ndvi_20261217.png,28.39,28.39,28.39,73,nubes
 2026-12-18 01:50:07,los_valles_veraguas,0.7913398146629333,-0.6901500225067139,-0.2537747025489807,Vegetación cubriendo,data/maps/farm_rgb_20261218.png,data/maps/farm_ndvi_20261218.png,22.16,22.16,22.16,80,algo de nubes
 2026-12-18 15:27:16,los_valles_veraguas,0.7913398146629333,-0.6901500225067139,-0.2537747025489807,Vegetación cubriendo,data/maps/farm_rgb_20261218.png,data/maps/farm_ndvi_20261218.png,24.1,24.1,24.1,70,nubes
+2026-12-19 01:50:43,los_valles_veraguas,0.7913398146629333,-0.6901500225067139,-0.2537747025489807,Vegetación cubriendo,data/maps/farm_rgb_20261219.png,data/maps/farm_ndvi_20261219.png,19.85,19.85,19.85,78,nubes dispersas
